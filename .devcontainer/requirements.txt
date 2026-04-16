@@ -1,0 +1,25 @@
+numpy==1.26.4
+pandas
+polars
+matplotlib
+seaborn
+scikit-learn
+torch --index-url https://download.pytorch.org/whl/cu128
+torchvision --index-url https://download.pytorch.org/whl/cu128
+torchaudio --index-url https://download.pytorch.org/whl/cu128
+tqdm
+torchinfo
+termcolor
+metaworld
+pyvirtualdisplay
+gym==0.25.2
+opencv-python
+moviepy==1.0.3
+wandb==0.17.4
+tensordict-nightly==2025.1.1
+torchrl-nightly==2025.1.1
+mediapy
+pybullet
+einops
+stable-baselines3[extra]
+torchrl

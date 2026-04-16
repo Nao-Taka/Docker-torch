@@ -7,7 +7,7 @@ services:                           # サービスを定義しますという決
     volumes:                        # マウントするファイルを指定する
       -  ../:/workspace/src       # ローカルのカレントディレクトリをコンテナのworkspace/srcにマウント
       - ./.claude:/home/ubuntu/.claude
-      - ./.local/bin:/home/ubuntu/.local/bin
+      #- ./.local/bin:/home/ubuntu/.local/bin
       # WSLg
       - /tmp/.X11-unix:/tmp/.X11-unix
       - /mnt/wslg:/mnt/wslg
